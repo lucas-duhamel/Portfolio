@@ -1,1 +1,36 @@
-[]
+
+[
+  {
+    "groupe": "Compétences humaines",
+    "items": [
+      { "nom": "Écoute active" },
+      { "nom": "Pensée critique" },
+      { "nom": "Gestion des priorités" },
+      { "nom": "Curiosité" },
+      { "nom": "Créativité" },
+      { "nom": "Attitude positive" }
+    ]
+  },
+  {
+    "groupe": "Outils bureautiques",
+    "items": [
+      { "nom": "Microsoft Word", "niveau": 3 },
+      { "nom": "Microsoft Excel", "niveau": 2 },
+      { "nom": "Microsoft PowerPoint", "niveau": 3 }
+    ]
+  },
+  {
+    "groupe": "Technologies et informatique",
+    "items": [
+      { "nom": "Domotique et bâtiments communicants" },
+      { "nom": "Vidéosurveillance" },
+      { "nom": "Installation et maintenance de systèmes géothermiques" },
+      { "nom": "Diagnostic et dépannage informatique" },
+      { "nom": "Hardware et Software" },
+      {
+        "nom": "Utilisation raisonnée et intelligente de l'IA",
+        "niveau": 3
+      }
+    ]
+  }
+]

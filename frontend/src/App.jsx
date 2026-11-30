@@ -64,9 +64,65 @@ function ProjectDetail() {
   const {slug}=useParams(); const state=useApi("/api/projets/"+encodeURIComponent(slug));
   return <section className="page wrap"><Link className="back" to="/projets">← Retour aux projets</Link><Etat state={state}>{state.data && <article className="detail"><p className="eyebrow">{state.data.categorie || "Projet"} {state.data.annee || ""}</p><h1>{state.data.titre}<span>.</span></h1><p className="intro">{state.data.resume}</p>{state.data.image && <img className="detail-image" src={state.data.image} alt={state.data.imageAlt || ("Illustration du projet " + state.data.titre)} />}<div className="tags">{(state.data.tags||[]).map(t=><span key={t}>{t}</span>)}</div>{["contexte","objectif","realisation","resultat"].map(k=>state.data[k] && <section key={k}><h2>{k==="realisation"?"Réalisation":k[0].toUpperCase()+k.slice(1)}</h2><p>{state.data[k]}</p></section>)}{state.data.technologies?.length>0 && <section><h2>Technologies</h2><p>{state.data.technologies.join(" · ")}</p></section>}</article>}</Etat></section>;
 }
+
 function Skills() {
-  const {data,loading,error}=useApi("/api/competences"); const labels=["","Notions","Autonome","Avancé"];
-  return <section className="page wrap"><div className="pagehead"><p className="eyebrow">Explorer / 02</p><h1>Compétences<span>.</span></h1><p>Les outils, méthodes et connaissances mobilisés dans mes projets.</p></div><Etat state={{loading,error}}>{data?.length ? <div className="grid">{data.map(group=><article className="card" key={group.groupe}><p className="eyebrow">{group.groupe}</p>{(group.items||[]).map(item=><div className="skill" key={item.nom}><span>{item.nom}</span><small>{labels[item.niveau] || "À préciser"}</small></div>)}</article>)}</div>:<div className="emptybox"><b>02—</b><div><h3>Compétences à compléter.</h3><p>Les technologies et niveaux seront ajoutés après validation.</p></div></div>}</Etat></section>;
+  const {data,loading,error}=useApi("/api/competences");
+  const labels=["À définir","Notions","Autonome","Avancé"];
+
+  return (
+    <section className="page wrap">
+      <div className="pagehead">
+        <p className="eyebrow">Explorer / 02</p>
+        <h1>Compétences<span>.</span></h1>
+        <p>Les outils, méthodes et connaissances mobilisés dans mes projets.</p>
+      </div>
+
+      <Etat state={{loading,error}}>
+        {data?.length ? (
+          <div className="grid">
+            {data.map(group=>(
+              <article className="card" key={group.groupe}>
+                <p className="eyebrow">{group.groupe}</p>
+
+                {(group.items||[]).map(item=>(
+                  <div className="skill" key={item.nom}>
+                    <div className="skill-info">
+                      <span>{item.nom}</span>
+                      <small>{labels[item.niveau ?? 0]}</small>
+                    </div>
+
+                    {item.niveau != null && (
+                      <div
+                        className="skill-track"
+                        role="progressbar"
+                        aria-label={item.nom}
+                        aria-valuemin="0"
+                        aria-valuemax="3"
+                        aria-valuenow={item.niveau}
+                      >
+                        <div
+                          className="skill-fill"
+                          style={{width: `${(item.niveau / 3) * 100}%`}}
+                        />
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </article>
+            ))}
+          </div>
+        ) : (
+          <div className="emptybox">
+            <b>02—</b>
+            <div>
+              <h3>Compétences à compléter.</h3>
+              <p>Les technologies et niveaux seront ajoutés après validation.</p>
+            </div>
+          </div>
+        )}
+      </Etat>
+    </section>
+  );
 }
 function About() {
   const profil=useApi("/api/profil"),parcours=useApi("/api/parcours");

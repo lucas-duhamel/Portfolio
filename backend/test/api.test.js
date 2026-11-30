@@ -23,7 +23,7 @@ test("les routes de contenu renvoient du JSON", async () => {
   for (const route of ["/api/profil","/api/projets","/api/competences","/api/parcours"]) {
     const response = await fetch(baseUrl + route);
     assert.equal(response.status, 200, route);
-    assert.match(response.headers.get("content-type"), /application\\/json/);
+    assert.match(response.headers.get("content-type"), /application\/json/);
   }
 });
 

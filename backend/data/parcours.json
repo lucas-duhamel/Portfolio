@@ -1,1 +1,45 @@
 []
+[
+  {
+    "periode": "2025 – 2027",
+    "intitule": "Master Smart & Green Building",
+    "organisme": "ESIEE-IT – École CCI Paris Île-de-France",
+    "description": "Formation orientée vers l'ingénierie informatique, les bâtiments intelligents et les technologies connectées."
+  },
+  {
+    "periode": "2023 – 2024",
+    "intitule": "Licence professionnelle Coordinateur de projet immotique",
+    "organisme": "ESIEE-IT – École CCI Paris",
+    "description": "Formation en coordination et gestion de projets liés à l'immotique."
+  },
+  {
+    "periode": "2021 – 2023",
+    "intitule": "BTS FED – Domotique et bâtiments communicants",
+    "organisme": "ESIEE-IT – École CCI Paris",
+    "description": "Formation aux systèmes domotiques et aux équipements communicants du bâtiment."
+  },
+  {
+    "periode": "2021",
+    "intitule": "Baccalauréat STI2D – Énergie et Environnement",
+    "organisme": "Lycée Viollet-le-Duc",
+    "description": ""
+  },
+  {
+    "periode": "Novembre – Décembre 2024",
+    "intitule": "Chargé d'accueil et de vente",
+    "organisme": "Chariot à Fromage",
+    "description": "Accueil des clients, conseil et gestion des commandes dans une fromagerie artisanale."
+  },
+  {
+    "periode": "2023 – 2024",
+    "intitule": "Apprenti chargé d'affaires",
+    "organisme": "TIBERODE",
+    "description": "Participation à la gestion de projets dans une entreprise spécialisée en vidéosurveillance."
+  },
+  {
+    "periode": "2021 – 2023",
+    "intitule": "Apprenti technicien",
+    "organisme": "ECOTERMIC",
+    "description": "Installation et maintenance de systèmes de chauffage géothermique pour particuliers."
+  }
+]

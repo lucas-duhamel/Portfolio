@@ -1,1 +1,28 @@
 []
+[
+  {
+    "slug": "voyage-immersif-etats-unis",
+    "titre": "Voyage immersif aux États-Unis",
+    "categorie": "Expérience internationale",
+    "annee": "2025",
+    "resume": "Expérience immersive aux États-Unis réalisée de mars à juin 2025.",
+    "tags": ["International", "Découverte"],
+    "contexte": "Voyage immersif aux États-Unis de mars à juin 2025."
+  },
+  {
+    "slug": "installation-photovoltaique",
+    "titre": "Dimensionnement d'une installation photovoltaïque",
+    "categorie": "Projet technique",
+    "annee": "2021",
+    "resume": "Étude et dimensionnement d'une installation photovoltaïque dans le cadre d'un projet STI2D.",
+    "tags": ["Photovoltaïque", "Énergie", "STI2D"]
+  },
+  {
+    "slug": "prestations-informatiques-particuliers",
+    "titre": "Prestations informatiques pour particuliers",
+    "categorie": "Expérience technique",
+    "annee": "2018 – 2021",
+    "resume": "Réalisation de prestations ponctuelles : diagnostic, dépannage, installation et formation informatique.",
+    "tags": ["Informatique", "Hardware", "Software", "Dépannage"]
+  }
+]
